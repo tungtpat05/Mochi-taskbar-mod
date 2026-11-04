@@ -1,0 +1,23 @@
+{
+  "size": "Small",
+  "breed": "khabanh",
+  "autostart": true,
+  "reminders": {
+    "eyes": true,
+    "stretch": true,
+    "water": true,
+    "prayer": false
+  },
+  "eyes_min": 20,
+  "stretch_min": 50,
+  "water_min": 90,
+  "prayer_city": "",
+  "prayer_country": "",
+  "prayer_method": 3,
+  "telegram_chat_id": "",
+  "telegram_bot_token": "",
+  "telegram_token_file": "",
+  "hide_fullscreen": false,
+  "stay": false,
+  "music_mood": "happy"
+}

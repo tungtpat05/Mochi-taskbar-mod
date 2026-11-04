@@ -1,0 +1,19 @@
+# Build outputs & artifacts
+dist/
+build/
+*.o
+*.res.o
+*.zip
+*.log
+*.mov
+__pycache__/
+state.json
+
+# Large base binaries & legacy
+/Mochi.exe
+/Mochi.backup.exe
+/Mochi_new.exe
+/Mochi_dev.exe
+/py314.exe
+/version-export/
+/legacy/
